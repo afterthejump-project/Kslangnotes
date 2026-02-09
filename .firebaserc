@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "kslangnotes"
+  },
+  "targets": {
+    "kslangnotes": {
+      "hosting": {
+        "kslangnotes": [
+          "kslangnotes"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

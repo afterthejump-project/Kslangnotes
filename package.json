@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@dataconnect/generated": "file:src/dataconnect-generated",
+    "firebase": "^12.9.0",
+    "firebase-admin": "^13.6.1",
     "next": "16.0.8",
     "react": "19.2.1",
     "react-dom": "19.2.1"
