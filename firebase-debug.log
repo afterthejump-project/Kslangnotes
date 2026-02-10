@@ -91,3 +91,175 @@
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [debug] [2026-02-09T06:17:12.955Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [debug] [2026-02-09T06:17:12.956Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T07:34:51.402Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T07:34:51.405Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T07:34:51.411Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.412Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.414Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T07:34:51.415Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T07:34:51.418Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.418Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.421Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-09T07:34:51.533Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-09T07:34:51.808Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 429
+[debug] [2026-02-09T07:34:51.811Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"error":{"code":429,"message":"Quota exceeded for quota metric 'All requests' and limit 'All requests per minute' of service 'cloudbilling.googleapis.com' for consumer 'project_number:563584335869'.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"RATE_LIMIT_EXCEEDED","domain":"googleapis.com","metadata":{"quota_unit":"1/min/{project}","service":"cloudbilling.googleapis.com","quota_limit_value":"400","quota_limit":"StandardQuotaPerMinutePerProject","quota_metric":"cloudbilling.googleapis.com/standard_quota","quota_location":"global","consumer":"projects/563584335869"}},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Request a higher quota limit.","url":"https://cloud.google.com/docs/quotas/help/request_increase"}]}]}}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T07:34:51.836Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T07:34:51.837Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T07:34:51.842Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.842Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.842Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T07:34:51.853Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T07:34:51.853Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T07:34:51.853Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.853Z] Checked if tokens are valid: true, expires at: 1770626069209
+[debug] [2026-02-09T07:34:51.853Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-09T07:34:51.874Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 429
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T08:34:54.520Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T08:34:54.523Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T08:34:54.524Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.525Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.526Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T08:34:54.568Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T08:34:54.568Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T08:34:54.569Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.569Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.569Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-09T08:34:54.776Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 429
+[debug] [2026-02-09T08:34:54.777Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"error":{"code":429,"message":"Quota exceeded for quota metric 'All requests' and limit 'All requests per minute' of service 'cloudbilling.googleapis.com' for consumer 'project_number:563584335869'.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"RATE_LIMIT_EXCEEDED","domain":"googleapis.com","metadata":{"quota_metric":"cloudbilling.googleapis.com/standard_quota","quota_location":"global","consumer":"projects/563584335869","quota_unit":"1/min/{project}","quota_limit":"StandardQuotaPerMinutePerProject","service":"cloudbilling.googleapis.com","quota_limit_value":"400"}},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Request a higher quota limit.","url":"https://cloud.google.com/docs/quotas/help/request_increase"}]}]}}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T08:34:54.788Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T08:34:54.789Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T08:34:54.789Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.789Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.789Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T08:34:54.795Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T08:34:54.795Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T08:34:54.796Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.796Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:34:54.796Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-09T08:34:54.982Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 429
+[debug] [2026-02-09T08:34:54.983Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"error":{"code":429,"message":"Quota exceeded for quota metric 'All requests' and limit 'All requests per minute' of service 'cloudbilling.googleapis.com' for consumer 'project_number:563584335869'.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"RATE_LIMIT_EXCEEDED","domain":"googleapis.com","metadata":{"consumer":"projects/563584335869","quota_unit":"1/min/{project}","quota_limit_value":"400","service":"cloudbilling.googleapis.com","quota_location":"global","quota_limit":"StandardQuotaPerMinutePerProject","quota_metric":"cloudbilling.googleapis.com/standard_quota"}},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Request a higher quota limit.","url":"https://cloud.google.com/docs/quotas/help/request_increase"}]}]}}
+[debug] [2026-02-09T08:34:55.562Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 429
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-09T08:36:51.730Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T08:36:51.731Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T08:36:51.734Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:36:51.735Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:36:51.735Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-09T08:36:51.735Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-09T08:36:51.736Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:36:51.736Z] Checked if tokens are valid: true, expires at: 1770629675342
+[debug] [2026-02-09T08:36:51.738Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-09T08:36:51.810Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-09T08:36:52.060Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 429
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-10T15:32:18.394Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:18.395Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-10T15:32:18.398Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.399Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.399Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:18.399Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-10T15:32:18.403Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.403Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.407Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-10T15:32:18.443Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-10T15:32:18.696Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 200
+[debug] [2026-02-10T15:32:18.697Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"name":"projects/kslangnotes/billingInfo","projectId":"kslangnotes","billingAccountName":"","billingEnabled":false}
+[debug] [2026-02-10T15:32:18.710Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.710Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.726Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.727Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.728Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.728Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.729Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-02-10T15:32:18.729Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com  x-goog-user-project=kslangnotes
+[debug] [2026-02-10T15:32:18.731Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-02-10T15:32:18.731Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com  x-goog-user-project=kslangnotes
+[debug] [2026-02-10T15:32:18.733Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com [none]
+[debug] [2026-02-10T15:32:18.733Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com  x-goog-user-project=kslangnotes
+[debug] [2026-02-10T15:32:18.735Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 200
+[debug] [2026-02-10T15:32:18.735Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"name":"projects/kslangnotes/billingInfo","projectId":"kslangnotes","billingAccountName":"","billingEnabled":false}
+[debug] [2026-02-10T15:32:18.736Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.736Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.743Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.743Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.743Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.743Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:18.744Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-02-10T15:32:18.744Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com  x-goog-user-project=kslangnotes
+[debug] [2026-02-10T15:32:18.745Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-02-10T15:32:18.745Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com  x-goog-user-project=kslangnotes
+[debug] [2026-02-10T15:32:18.747Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com [none]
+[debug] [2026-02-10T15:32:18.747Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com  x-goog-user-project=kslangnotes
+[debug] [2026-02-10T15:32:19.198Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com 403
+[debug] [2026-02-10T15:32:19.198Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com [omitted]
+[debug] [2026-02-10T15:32:19.802Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-02-10T15:32:19.802Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-02-10T15:32:19.825Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com 200
+[debug] [2026-02-10T15:32:19.825Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-02-10T15:32:19.839Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com 403
+[debug] [2026-02-10T15:32:19.839Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseio.com [omitted]
+[debug] [2026-02-10T15:32:19.840Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-02-10T15:32:19.840Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-02-10T15:32:19.877Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com 200
+[debug] [2026-02-10T15:32:19.879Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/kslangnotes/services/cloudfunctions.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-10T15:32:19.883Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:19.883Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-10T15:32:19.883Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:19.883Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:19.883Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-10T15:32:20.926Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 200
+[debug] [2026-02-10T15:32:20.926Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"name":"projects/kslangnotes/billingInfo","projectId":"kslangnotes","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-10T15:32:20.935Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:20.935Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-10T15:32:20.963Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:20.963Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-10T15:32:20.963Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:20.963Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:20.963Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-10T15:32:20.975Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:20.975Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-10T15:32:20.975Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:20.975Z] Checked if tokens are valid: true, expires at: 1770741111550
+[debug] [2026-02-10T15:32:20.975Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo [none]
+[debug] [2026-02-10T15:32:21.204Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 200
+[debug] [2026-02-10T15:32:21.204Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"name":"projects/kslangnotes/billingInfo","projectId":"kslangnotes","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-10T15:32:21.206Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:21.206Z] > authorizing via signed-in user (afterthejump.project@gmail.com)
+[debug] [2026-02-10T15:32:22.009Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo 200
+[debug] [2026-02-10T15:32:22.009Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/kslangnotes/billingInfo {"name":"projects/kslangnotes/billingInfo","projectId":"kslangnotes","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-10T15:32:22.016Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-10T15:32:22.017Z] > authorizing via signed-in user (afterthejump.project@gmail.com)

@@ -1,12 +1,12 @@
-I0209 06:16:53.505108     561 load.go:31] Reloading schema and connectors...
-I0209 06:16:53.778531     561 control.go:100] [/emulator/kslangnotes 8721] UpdateResources(): done
+I0210 15:31:56.018655     595 load.go:31] Reloading schema and connectors...
+I0210 15:31:56.211843     595 control.go:100] [/emulator/kslangnotes d507] UpdateResources(): done
 Main schema: sources: schema/schema.gql [1992B] 
-Connector "example": sources: example/mutations.gql [1243B] example/queries.gql [1801B] 
-I0209 06:16:53.945863     561 codegen.go:80] [connector "example" javascriptSdk] Generating sources into "/home/user/kslangnotes/src/dataconnect-generated"
-I0209 06:16:54.037946     561 collector.go:107] schema extensions wrote into "/home/user/kslangnotes/dataconnect/.dataconnect/schema"
-Generated sources: main/implicit.gql [1261B] main/input.gql [28173B] main/relation.gql [14318B] main/query.gql [5099B] main/mutation.gql [13679B] prelude.gql [73281B] 
-I0209 06:16:54.048862     561 collector.go:107] connector "example" javascriptSdk wrote into "/home/user/kslangnotes/src/dataconnect-generated"
-Generated sources: react/README.md [48299B] .guides/setup.md [1682B] index.d.ts [8025B] esm/index.esm.js [3561B] esm/package.json [17B] README.md [40931B] react/index.d.ts [3961B] react/esm/package.json [17B] index.cjs.js [4051B] react/package.json [460B] react/esm/index.esm.js [3269B] .guides/usage.md [3489B] .guides/config.json [236B] package.json [863B] react/index.cjs.js [3439B] 
-I0209 06:16:54.062016     561 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
-I0209 06:16:54.062095     561 load.go:109] Finished reloading
-I0209 06:16:54.090203     561 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+Connector "example": sources: example/queries.gql [1801B] example/mutations.gql [1243B] 
+I0210 15:31:56.372618     595 codegen.go:80] [connector "example" javascriptSdk] Generating sources into "/home/user/kslangnotes/src/dataconnect-generated"
+I0210 15:31:56.425333     595 collector.go:107] schema extensions wrote into "/home/user/kslangnotes/dataconnect/.dataconnect/schema"
+Generated sources: prelude.gql [73281B] main/mutation.gql [13679B] main/implicit.gql [1261B] main/input.gql [28173B] main/relation.gql [14318B] main/query.gql [5099B] 
+I0210 15:31:56.433826     595 collector.go:107] connector "example" javascriptSdk wrote into "/home/user/kslangnotes/src/dataconnect-generated"
+Generated sources: .guides/usage.md [3489B] .guides/config.json [236B] index.d.ts [8025B] react/package.json [460B] .guides/setup.md [1682B] index.cjs.js [4051B] package.json [863B] react/esm/package.json [17B] react/index.cjs.js [3439B] react/esm/index.esm.js [3269B] react/README.md [48299B] esm/index.esm.js [3561B] README.md [40931B] react/index.d.ts [3961B] esm/package.json [17B] 
+I0210 15:31:56.445577     595 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I0210 15:31:56.447464     595 load.go:109] Finished reloading
+I0210 15:31:56.461700     595 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50001
